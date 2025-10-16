@@ -1,0 +1,15 @@
+name: EED
+version: '1.2.0'
+main: me.penguinx13.eed.EED
+api-version: '1.19'
+commands:
+  eed:
+    description: Main command for EED.
+    usage: /eed [reload]
+    permission: eed.use
+    aliases: [bpip]
+    subcommands:
+      reload:
+        description: Reloads the EED config file.
+        usage: /eed reload
+        permission: eed.reload
