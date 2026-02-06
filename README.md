@@ -3,5 +3,6 @@ Edit Explosion Damage (EED) is a plugin for Minecraft that allows you to customi
 
 command:
 - /eed reload
+  
 permision:
 - eed.reload
